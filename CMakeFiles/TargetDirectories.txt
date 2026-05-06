@@ -1,0 +1,3 @@
+/home/priyanshu/Desktop/rubik_cube/rubiks-cube-solver/build/CMakeFiles/rubiks_cube_solver.dir
+/home/priyanshu/Desktop/rubik_cube/rubiks-cube-solver/build/CMakeFiles/edit_cache.dir
+/home/priyanshu/Desktop/rubik_cube/rubiks-cube-solver/build/CMakeFiles/rebuild_cache.dir
